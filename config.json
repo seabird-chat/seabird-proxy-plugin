@@ -1,8 +1,8 @@
 {
   "proxied_channels": [
     {
-      "source": "irc://seabird/%23encoded%2Dtest",
-      "target": "irc://seabird/%23encoded%2Dtest",
+      "source": "sbc_5k2q8mzx7v1rc",
+      "target": "sbc_9w4hb2kd8xq3n",
       "user_suffix": " (PROXY)"
     }
   ]

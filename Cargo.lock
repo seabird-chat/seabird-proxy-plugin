@@ -926,9 +926,9 @@ checksum = "f91339c0467de62360649f8d3e185ca8de4224ff281f66000de5eb2a77a79041"
 
 [[package]]
 name = "seabird"
-version = "0.4.0-alpha.5"
+version = "0.4.0-alpha.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "28bc686689f9585f24d34b94d6241ecf96eea16fdb422a78e99d0a066b7deb41"
+checksum = "d68f4fe18bd0de8c4bb20e2549aca9b6bdf2a2c26d02f21dfbf7dfa7d128e007"
 dependencies = [
  "anyhow",
  "http",

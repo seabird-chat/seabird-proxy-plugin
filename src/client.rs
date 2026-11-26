@@ -372,6 +372,10 @@ impl Client {
             | SeabirdEventInner::PrivateAction(_)
             | SeabirdEventInner::SendPrivateMessage(_)
             | SeabirdEventInner::PerformPrivateAction(_) => {}
+
+            // Backends and channels coming and going isn't chat. Messages to a
+            // target that's gone fail and are logged.
+            SeabirdEventInner::BackendUpdated(_) | SeabirdEventInner::ChannelUpdated(_) => {}
         }
 
         Ok(())
@@ -483,7 +487,7 @@ mod tests {
 
     fn target(style: Vec<UserStyle>) -> ChannelTarget {
         ChannelTarget::new(
-            "irc://x/#c".to_string(),
+            "sbc_5k2q8mzx7v1rc".to_string(),
             Some("<".to_string()),
             Some(">".to_string()),
             style,
